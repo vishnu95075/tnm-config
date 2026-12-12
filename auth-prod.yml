@@ -53,8 +53,8 @@ build:
 auth:
   description: "Welcome to Auth service. This service have authentication creation related code.It's from Config Service"
   contactDetails:
-    name: "Vishnu Kumar Developer (Production) ABC"
-    email: "vishnukp95075@gmail.com ABC"
+    name: "Vishnu Kumar Developer (Production)"
+    email: "vishnukp95075@gmail.com"
   onCallSupport:
     - +91 9334921191
     - +91 1191990000
